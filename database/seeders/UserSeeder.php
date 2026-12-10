@@ -17,29 +17,24 @@ class UserSeeder extends Seeder
     {
         DB::table('users')->insert([
             'name' => 'Sistema ',
-            'email' => 'sistema@tallerh.site',
-            'password' => Hash::make('Jriver@1997'),
+            'email' => 'sistema@tallerautomotrizhernandez.com',
+            'password' => Hash::make('Sistema@Taller@27'),
         ]);
         DB::table('users')->insert([
             'name' => 'Lester Hernandez',
-            'email' => 'gerencia@tallerh.site',
-            'password' => Hash::make('G3r3nc1@.2025'),
+            'email' => 'lester.hernandez@tallerautomotrizhernandez.com',
+            'password' => Hash::make('Lester@Taller@27'),
         ]);
         DB::table('users')->insert([
             'name' => 'Leda Hernandez',
-            'email' => 'admin@tallerh.site',
-            'password' => Hash::make('@dm1n.2025'),
+            'email' => 'leda.hernandez@tallerautomotrizhernandez.com',
+            'password' => Hash::make('Leda@Taller@27'),
         ]);
         DB::table('users')->insert([
             'name' => 'Cecilia Hernandez',
-            'email' => 'contaduria@tallerh.site',
-            'password' => Hash::make('c0nt@dur1@.2025'),
+            'email' => 'cecilia.hernandez@tallerautomotrizhernandez.com',
+            'password' => Hash::make('Cecilia@Taller@27'),
         ]);
-        DB::table('users')->insert([
-            'name' => 'Tetsing user',
-            'email' => 'test@test.com',
-            'password' => Hash::make('ABCD1234'),
-        ]);
-
+    
     }
 }
